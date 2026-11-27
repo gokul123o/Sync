@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-notif-cancel"
+description = "Enables the notif_cancel command without any pre-configured scope."
+commands.allow = ["notif_cancel"]
+
+[[permission]]
+identifier = "deny-notif-cancel"
+description = "Denies the notif_cancel command without any pre-configured scope."
+commands.deny = ["notif_cancel"]

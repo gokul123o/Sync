@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+.env
+.env.*
+!.env.example
+coverage/
+*.apk
+*.aab
+*.keystore
+*.jks
+expo-env.d.ts

@@ -1,0 +1,34 @@
+[project]
+name = "lifesync-backend"
+version = "1.0.0"
+requires-python = ">=3.13"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings_test"
+python_files = ["test_*.py"]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+asyncio_mode = "auto"
+markers = ["pg: requires PostgreSQL (set TEST_DATABASE_URL); skipped on SQLite"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"
+extend-exclude = ["migrations"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S", "BLE"]
+ignore = ["S101", "B904"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E501"]
+
+[tool.mypy]
+python_version = "3.13"
+plugins = ["mypy_django_plugin.main"]
+ignore_missing_imports = true
+check_untyped_defs = true
+exclude = ["migrations", "tests"]
+
+[tool.django-stubs]
+django_settings_module = "config.settings_test"

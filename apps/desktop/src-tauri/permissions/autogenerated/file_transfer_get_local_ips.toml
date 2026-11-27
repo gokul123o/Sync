@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-file-transfer-get-local-ips"
+description = "Enables the file_transfer_get_local_ips command without any pre-configured scope."
+commands.allow = ["file_transfer_get_local_ips"]
+
+[[permission]]
+identifier = "deny-file-transfer-get-local-ips"
+description = "Denies the file_transfer_get_local_ips command without any pre-configured scope."
+commands.deny = ["file_transfer_get_local_ips"]

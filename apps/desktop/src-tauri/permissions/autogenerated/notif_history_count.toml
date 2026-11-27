@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-notif-history-count"
+description = "Enables the notif_history_count command without any pre-configured scope."
+commands.allow = ["notif_history_count"]
+
+[[permission]]
+identifier = "deny-notif-history-count"
+description = "Denies the notif_history_count command without any pre-configured scope."
+commands.deny = ["notif_history_count"]

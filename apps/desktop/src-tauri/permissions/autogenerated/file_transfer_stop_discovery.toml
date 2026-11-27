@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-file-transfer-stop-discovery"
+description = "Enables the file_transfer_stop_discovery command without any pre-configured scope."
+commands.allow = ["file_transfer_stop_discovery"]
+
+[[permission]]
+identifier = "deny-file-transfer-stop-discovery"
+description = "Denies the file_transfer_stop_discovery command without any pre-configured scope."
+commands.deny = ["file_transfer_stop_discovery"]

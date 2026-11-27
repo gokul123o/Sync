@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-notif-schedule"
+description = "Enables the notif_schedule command without any pre-configured scope."
+commands.allow = ["notif_schedule"]
+
+[[permission]]
+identifier = "deny-notif-schedule"
+description = "Denies the notif_schedule command without any pre-configured scope."
+commands.deny = ["notif_schedule"]
